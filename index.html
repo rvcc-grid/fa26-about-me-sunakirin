@@ -8,11 +8,24 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/nav.css" />
   </head>
   <body>
     <header>
-      <img src="./img/blue-bird-logo-96.svg" alt="Blue origami logo" />
-      <h1>About Me</h1>
+      <nav class="navbar">
+        <div class="logo">
+          <img src="./img/blue-bird-logo-96.svg" class="logo-img" alt="Blue origami logo" />
+          <h1 class="logo-title">About Me</h1>
+        </div>
+        <div class="navbar-links">
+          <ul>
+            <li><a href="#bio" class="nav-link">Bio</a></li>
+            <li><a href="#gallery" class="nav-link">Gallery</a></li>
+            <li><a href="#lit" class="nav-link">Blog</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
     </header>
     <main>
       <section id="hero">
@@ -60,7 +73,7 @@
         <h2>A video about how the divinity of cookies holds the fabric of civilization together:</h2>
         <iframe id="myVideo" height="480" src="https://www.youtube.com/embed/bXhiKHjSNX0?si=Hxsd1xr41iRnlLEj" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </section>
-      <section id="contact" style="margin: 100px;">
+      <section id="contact" style="margin: 100px">
         <form action="https://api.web3forms.com/submit" method="POST">
           <input type="hidden" name="access_key" value="c70d1f5f-e988-41cb-ae3d-c59cc93df55a" />
           <input type="hidden" name="subject" value="New message from my About Me page" />
