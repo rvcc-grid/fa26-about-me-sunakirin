@@ -1,7 +1,7 @@
 /* make scrolling smooth */
 
 html {
-    scroll-behavior: smooth;
+  scroll-behavior: smooth;
 }
 
 /* 
@@ -23,26 +23,75 @@ main {
 
 /* navbar */
 
-
+.navbar {
+  background-color: #dbc0a7;
+  display: flex;
+  color: #8c7783;
+  flex-direction: column;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
 
 /* logo */
 
+.logo {
+  display: flex;
+  align-items: center;
+}
 
+.logo img {
+  height: 6vw;
+  width: 6vw;
+}
+
+.logo h1 {
+  font-size: 1.2em;
+}
 
 /* navigation list */
 
+.navbar-links li {
+  list-style: none;
+  display: block;
+  padding: 0.5em 0;
+}
 
 /*  
  style all a tags in header 
  and then on hover
 */
 
+.navbar-links a {
+  color: #8c7783;
+  background-attachment: none;
+  font-size: 1.5rem;
+  padding: 1rem 1.25rem;
+  letter-spacing: 2px;
+  text-decoration: none;
+  display: inline-block;
+}
 
-
-
+.navbar-links a:hover, .navbar-links a:focus {
+  color: #dbc0a7;
+  background-color: #8c7783;
+  border-radius: 10px;
+  outline: none;
+}
 
 /* 
 media query for non-mobile nav bar
 min-width set to width of nav elements 
 such that no text wraps 
 */
+
+@media screen and (min-width: 60em) {
+  .navbar {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .navbar ul {
+    display: flex;
+    justify-content: space-between;
+  }
+}
