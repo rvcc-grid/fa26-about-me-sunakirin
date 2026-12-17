@@ -1,5 +1,7 @@
 # ABOUT ME
 
+<img src="./img/aboutme.png" alt="Avatar picture of me" />
+
 I am Dereck Guardado.
 
 The link to my website can be located at https://rvcc-grid.github.io/fa26-about-me-sunakirin/
