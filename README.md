@@ -17,4 +17,4 @@ The color scheme that is being used here contains the following colors:
 `#8c7783` for the navbar text color
 <hr>
 
-Released under the GNU General Public License (GPL)
+Released under the GNU General Public License (GPL) - Essentially, you are allowed to distribute your own version of this project, but it cannot be close-sourced. 
