@@ -99,7 +99,7 @@ such that no text wraps
 
 /* color variables */
 :root {
-  --clr-primary: #0e48fe;
+  --clr-primary: #dbc0a7;
   --clr-primary-hover: #29e6a7;
   --clr-primary-dark: #039d69;
   --clr-gray100: #f9fbff;
@@ -124,13 +124,12 @@ such that no text wraps
 }
 
 body {
-  font-weight: 700;
-  color: var(--clr-gray600);
   height: 100vh;
 }
 
 .nav {
   border-bottom: 1px solid var(--clr-gray200);
+  background-color: var(--clr-primary);
 }
 
 .nav__toggle {
@@ -162,7 +161,7 @@ body {
   flex-direction: column;
   gap: 2rem;
   align-items: center;
-  margin: 1rem;
+  padding: 1rem;
 }
 
 .nav__menu li {
